@@ -1,0 +1,17 @@
+================================================================================
+MODEL COMPARISON REPORT
+================================================================================
+
+Summary Table:
+model            dataset  accuracy  precision  recall  f1  roc_auc
+   lr sample_dataset.csv       1.0        1.0     1.0 1.0      1.0
+   rf sample_dataset.csv       1.0        1.0     1.0 1.0      1.0
+
+Best Models per Metric:
+  accuracy       : lr                   (1.0000)
+  precision      : lr                   (1.0000)
+  recall         : lr                   (1.0000)
+  f1             : lr                   (1.0000)
+  roc_auc        : lr                   (1.0000)
+
+================================================================================

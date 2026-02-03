@@ -1,0 +1,10 @@
+2026-02-03 11:58:37 - Starting experiment: exp_20260203_115837
+2026-02-03 11:58:37 - Random seed: 42
+2026-02-03 11:58:37 - 
+============================================================
+2026-02-03 11:58:37 - Processing dataset: sample_dataset.csv
+2026-02-03 11:58:37 - ============================================================
+2026-02-03 11:58:37 - Loading dataset: sample_dataset.csv
+2026-02-03 11:58:37 - ERROR processing sample_dataset.csv: Dataset not found: data\raw\sample_dataset.csv
+2026-02-03 11:58:37 - 
+Generating comparison report...

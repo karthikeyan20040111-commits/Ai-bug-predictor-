@@ -1,0 +1,33 @@
+data_dir: data/raw
+datasets:
+- sample_dataset.csv
+description: Experiment from command-line
+evaluation:
+  metrics:
+  - accuracy
+  - precision
+  - recall
+  - f1
+  - roc_auc
+  save_models: true
+  save_predictions: true
+feature_selection: null
+feature_types:
+- static
+models:
+- lr
+- rf
+name: cli_experiment
+output_dir: experiments/test_run
+preprocessing:
+  handle_imbalance: smote
+  normalization: standard
+  outlier_handling: clip
+random_seed: 42
+test_ratio: 0.15
+train_ratio: 0.7
+training:
+  cross_validation: true
+  hyperparameter_tuning: false
+  n_cv_folds: 5
+val_ratio: 0.15

@@ -1,0 +1,14 @@
+{
+  "exp_20260203_112820": {
+    "id": "exp_20260203_112820",
+    "dataset": "sample_dataset.csv",
+    "models": [
+      "lr"
+    ],
+    "status": "completed",
+    "created_at": "2026-02-03T11:28:20.491730",
+    "started_at": "2026-02-03T11:28:20.508913",
+    "completed_at": "2026-02-03T11:28:20.535261",
+    "error": null
+  }
+}

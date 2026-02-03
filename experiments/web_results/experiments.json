@@ -1,0 +1,92 @@
+{
+  "exp_20260203_113322": {
+    "id": "exp_20260203_113322",
+    "dataset": "sample_dataset.csv",
+    "models": [
+      "lr"
+    ],
+    "status": "completed",
+    "created_at": "2026-02-03T11:33:22.404956",
+    "started_at": "2026-02-03T11:33:22.418842",
+    "completed_at": "2026-02-03T11:33:22.460628",
+    "error": null
+  },
+  "exp_20260203_114005": {
+    "id": "exp_20260203_114005",
+    "dataset": "sample_dataset.csv",
+    "models": [
+      "lr",
+      "rf",
+      "svm",
+      "mlp"
+    ],
+    "status": "completed",
+    "created_at": "2026-02-03T11:40:05.174321",
+    "started_at": "2026-02-03T11:40:05.182178",
+    "completed_at": "2026-02-03T11:40:05.240088",
+    "error": null
+  },
+  "exp_20260203_114716": {
+    "dataset": "sample_dataset.csv",
+    "models": [
+      "lr"
+    ],
+    "status": "completed",
+    "created_at": "2026-02-03T11:47:16.079097",
+    "started_at": "2026-02-03T11:47:16.084752",
+    "completed_at": "2026-02-03T11:47:16.130855",
+    "error": null,
+    "experiment_id": "exp_20260203_114716"
+  },
+  "exp_20260203_115837": {
+    "dataset": "sample_dataset.csv",
+    "models": [
+      "lr"
+    ],
+    "status": "completed",
+    "created_at": "2026-02-03T11:58:37.376426",
+    "started_at": "2026-02-03T11:58:37.392591",
+    "completed_at": "2026-02-03T11:58:37.427381",
+    "error": null,
+    "experiment_id": "exp_20260203_115837"
+  },
+  "exp_20260203_120335": {
+    "dataset": "sample_dataset.csv",
+    "models": [
+      "lr",
+      "rf",
+      "mlp",
+      "svm"
+    ],
+    "status": "completed",
+    "created_at": "2026-02-03T12:03:35.836847",
+    "started_at": "2026-02-03T12:03:35.843226",
+    "completed_at": "2026-02-03T12:03:35.883301",
+    "error": null,
+    "experiment_id": "exp_20260203_120335"
+  },
+  "exp_20260203_121015": {
+    "dataset": "sample_dataset.csv",
+    "models": [
+      "lr"
+    ],
+    "status": "running",
+    "created_at": "2026-02-03T12:10:15.881214",
+    "started_at": "2026-02-03T12:10:15.891665",
+    "completed_at": null,
+    "error": null,
+    "experiment_id": "exp_20260203_121015"
+  },
+  "exp_20260203_121427": {
+    "dataset": "sample_dataset.csv",
+    "models": [
+      "lr"
+    ],
+    "status": "completed",
+    "created_at": "2026-02-03T12:14:27.002227",
+    "started_at": "2026-02-03T12:14:27.010924",
+    "completed_at": "2026-02-03T12:14:29.004211",
+    "error": null,
+    "experiment_id": "exp_20260203_121427"
+  }
+}

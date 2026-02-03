@@ -1,0 +1,3 @@
+model,dataset,accuracy,precision,recall,f1,roc_auc
+lr,sample_dataset.csv,1.0,1.0,1.0,1.0,1.0
+rf,sample_dataset.csv,1.0,1.0,1.0,1.0,1.0
